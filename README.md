@@ -13,7 +13,7 @@ Run `python3 -m http.server 8000` from the repository root and visit `http://loc
 
 ## Before app release
 
-The website itself has no analytics scripts, forms, cookies, local storage or location requests. The privacy policy reflects the developer-supplied app disclosures for R&R Holdings & Ventures LLC, with support@rrholdingsventuresllccom.com as the support/privacy contact. Confirm the configured retention period of Firebase / Google Cloud access logs before app store submission, and replace the explicit pending-confirmation language in the retention section. Confirm the policy against production code and SDK behavior; ensure Apple App Privacy and Google Play Data safety disclosures match. Do not use public GitHub issues to collect personal data.
+The website itself has no analytics scripts, forms, cookies, local storage or location requests. The privacy policy reflects the developer-supplied app disclosures for R&R Holdings & Ventures LLC, with support@rrholdingsventuresllccom.com as the support/privacy contact. The developer confirmed that Google Cloud is the hosting provider and that access logs are retained for 30 days. Confirm the policy against production code and SDK behavior; ensure Apple App Privacy and Google Play Data safety disclosures match. Do not use public GitHub issues to collect personal data.
 
 Reference guidance: [Apple App Privacy](https://developer.apple.com/app-store/app-privacy-details/), [Google Play User Data](https://support.google.com/googleplay/android-developer/answer/10144311), [FTC mobile app guidance](https://www.ftc.gov/business-guidance/resources/marketing-your-mobile-app-get-it-right-start).
 
